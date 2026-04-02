@@ -1,0 +1,224 @@
+{
+"nav": {
+"home": "Home",
+"traditions": "Traditions",
+"events": "Events",
+"community": "Community",
+"quiz": "Quiz",
+"aiAssistant": "AI Assistant",
+"login": "Login",
+"register": "Register",
+"logout": "Logout",
+"profile": "Profile",
+"admin": "Admin"
+},
+"home": {
+"welcome": "Welcome to",
+"title": "Qazaqlyq",
+"subtitle": "Discover the richness of Kazakh traditions, culture, and heritage",
+"getStarted": "Get Started",
+"exploreTraditions": "Explore Traditions",
+"features": {
+"title": "Explore Our Platform",
+"subtitle": "Everything you need to learn, share, and celebrate Kazakh culture",
+"richContent": {
+"title": "Rich Content Library",
+"description": "Explore articles, videos, and podcasts about Kazakh traditions"
+},
+"events": {
+"title": "Cultural Events",
+"description": "Discover festivals, exhibitions, and workshops near you"
+},
+"community": {
+"title": "Community Forum",
+"description": "Connect with others passionate about Kazakh culture"
+},
+"quiz": {
+"title": "Interactive Quizzes",
+"description": "Test your knowledge with fun educational games"
+},
+"experts": {
+"title": "Expert Contributors",
+"description": "Learn from cultural experts and practitioners"
+},
+"daily": {
+"title": "Daily Discoveries",
+"description": "Get tradition and word of the day notifications"
+}
+},
+"cta": {
+"title": "Join Our Growing Community",
+"subtitle": "Connect with thousands of people passionate about preserving and celebrating Kazakh culture",
+"button": "Create Your Account"
+}
+},
+"traditions": {
+"title": "Traditions",
+"search": "Search traditions...",
+"allCategories": "All Categories",
+"allSeasons": "All Seasons",
+"spring": "Spring",
+"summer": "Summer",
+"autumn": "Autumn",
+"winter": "Winter"
+},
+"events": {
+"title": "Cultural Events",
+"subtitle": "Discover and attend events celebrating Kazakh culture",
+"search": "Search events...",
+"register": "Register",
+"registered": "Registered",
+"unregister": "Unregister",
+"full": "Event Full"
+},
+"articles": {
+"title": "Articles",
+"submit": "Submit Article",
+"pending": "Pending",
+"approved": "Approved",
+"rejected": "Rejected"
+},
+"profile": {
+"title": "My Profile",
+"editProfile": "Edit Profile",
+"myArticles": "My Articles",
+"memberSince": "Member since",
+"updateSuccess": "Profile updated successfully!",
+"updateError": "Failed to update profile",
+"changeAvatar": "Change Avatar",
+"avatarHint": "JPG, PNG up to 5MB",
+"bio": "Bio",
+"bioPlaceholder": "Tell us about yourself...",
+"preferredLanguage": "Preferred Language"
+},
+"auth": {
+"login": "Login",
+"register": "Register",
+"email": "Email",
+"password": "Password",
+"confirmPassword": "Confirm Password",
+"username": "Username",
+"firstName": "First Name",
+"lastName": "Last Name",
+"haveAccount": "Already have an account?",
+"noAccount": "Don't have an account?",
+"signIn": "Sign In",
+"signUp": "Sign Up"
+},
+
+"admin": {
+"dashboard": "Admin Dashboard",
+"moderation": "Moderation Queue",
+"notifications": "Notifications",
+"traditions": "Manage Traditions",
+"events": "Manage Events",
+"approve": "Approve",
+"reject": "Reject",
+"totalUsers": "Total Users",
+"pendingArticles": "Pending Articles",
+"totalTraditions": "Total Traditions",
+"activeEvents": "Active Events",
+"createNotification": "Create Notification",
+"notificationSent": "Notification sent to all users!",
+"notificationError": "Failed to send notification",
+"notificationDesc": "Create announcements, daily words, and updates for all users"
+},
+"notifications": {
+"title": "Notifications",
+"unread": "unread",
+"markAllRead": "Mark All as Read",
+"allMarkedRead": "All notifications marked as read",
+"new": "New",
+"noNotifications": "No notifications yet",
+"noNotificationsDesc": "We'll notify you when something important happens",
+"backToHome": "Back to Home"
+},
+"quiz": {
+"title": "Cultural Quizzes",
+"subtitle": "Test your knowledge and learn more about Kazakh culture",
+"start": "Start Quiz",
+"difficulty": "Difficulty",
+"questions": "Questions",
+"timeLimit": "Time Limit",
+"category": "Category",
+"nextQuestion": "Next Question",
+"finishQuiz": "Finish Quiz",
+"explanation": "Explanation",
+"quizCompleted": "Quiz Completed!",
+"yourScore": "Your Score",
+"tryAgain": "Try Again",
+"backToQuizzes": "Back to Quizzes"
+},
+"ai": {
+"title": "AI Cultural Assistant",
+"subtitle": "Ask me anything about Kazakh culture and traditions",
+"welcomeMessage": "Hello! I'm your AI assistant specializing in Kazakh culture and traditions. How can I help you today?",
+"placeholder": "Ask about Kazakh culture...",
+"loginRequired": "Please login to use the AI assistant",
+"error": "Failed to get response",
+"suggested": "Suggested questions:",
+"question1": "Tell me about Nauryz celebration",
+"question2": "What is traditional Kazakh cuisine?",
+"question3": "Explain Kazakh wedding traditions",
+"question4": "What are popular Kazakh musical instruments?",
+"infoTitle": "About this assistant",
+"infoText": "This AI assistant is trained to provide accurate information about Kazakh culture, traditions, language, and history. Feel free to ask any questions!"
+},
+
+"community": {
+"title": "Community Forum",
+"subtitle": "Connect, share, and learn together",
+"startDiscussion": "Start a Discussion",
+"members": "Members",
+"discussions": "Discussions",
+"activeToday": "Active Today",
+"contributors": "Contributors",
+"searchDiscussions": "Search discussions...",
+"allCategories": "All Categories",
+"topics": "topics",
+"lastPost": "Last post",
+"searchResults": "Search Results",
+"backToCategories": "Back to Categories",
+"by": "by",
+"noTopics": "No topics found",
+"newDiscussion": "New Discussion",
+"category": "Category",
+"selectCategory": "Select a category",
+"topicTitle": "Topic Title",
+"topicTitlePlaceholder": "What would you like to discuss?",
+"topicContent": "Content",
+"topicContentPlaceholder": "Share your thoughts...",
+"createTopic": "Create Topic",
+"topicCreated": "Topic created successfully!",
+"topicError": "Failed to create topic",
+"loginRequired": "Please login to create a topic",
+"fillAllFields": "Please fill in all fields",
+"backToForum": "Back to Forum",
+"topicNotFound": "Topic not found",
+"pinned": "Pinned",
+"locked": "Locked",
+"replies": "Replies",
+"postReply": "Post Reply",
+"replyPlaceholder": "Write your reply...",
+"replyPosted": "Reply posted successfully!",
+"replyError": "Failed to post reply",
+"emptyReply": "Reply cannot be empty",
+"loginToReply": "Please login to reply",
+"topicLocked": "This topic is locked and cannot be replied to"
+},
+"common": {
+"save": "Save",
+"saving": "Saving...",
+"posting": "Posting...",
+"cancel": "Cancel",
+"delete": "Delete",
+"edit": "Edit",
+"close": "Close",
+"loading": "Loading...",
+"error": "Error",
+"success": "Success",
+"confirm": "Confirm",
+"search": "Search",
+"create": "Create"
+}
+}

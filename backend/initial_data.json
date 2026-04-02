@@ -1,0 +1,199 @@
+[
+  {
+    "model": "users.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$test$hash",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "testuser",
+      "first_name": "Test",
+      "last_name": "User",
+      "email": "user@qazaqlyq.kz",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-01-01T00:00:00Z",
+      "role": "user",
+      "avatar": null,
+      "bio": "Lover of Kazakh culture",
+      "preferred_language": "en",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "traditions.category",
+    "pk": 1,
+    "fields": {
+      "name_en": "Celebrations & Festivals",
+      "name_ru": "Праздники и фестивали",
+      "name_kz": "Мерекелер мен фестивальдар",
+      "slug": "celebrations-festivals",
+      "icon": "🎉"
+    }
+  },
+  {
+    "model": "traditions.category",
+    "pk": 2,
+    "fields": {
+      "name_en": "Family Customs",
+      "name_ru": "Семейные традиции",
+      "name_kz": "Отбасылық дәстүрлер",
+      "slug": "family-customs",
+      "icon": "👨‍👩‍👧‍👦"
+    }
+  },
+  {
+    "model": "traditions.category",
+    "pk": 3,
+    "fields": {
+      "name_en": "National Cuisine",
+      "name_ru": "Национальная кухня",
+      "name_kz": "Ұлттық тағамдар",
+      "slug": "national-cuisine",
+      "icon": "🍖"
+    }
+  },
+  {
+    "model": "traditions.category",
+    "pk": 4,
+    "fields": {
+      "name_en": "Music & Dance",
+      "name_ru": "Музыка и танцы",
+      "name_kz": "Музыка және би",
+      "slug": "music-dance",
+      "icon": "🎵"
+    }
+  },
+  {
+    "model": "traditions.category",
+    "pk": 5,
+    "fields": {
+      "name_en": "Arts & Crafts",
+      "name_ru": "Декоративно-прикладное искусство",
+      "name_kz": "Қолөнер",
+      "slug": "arts-crafts",
+      "icon": "🎨"
+    }
+  },
+  {
+    "model": "traditions.tradition",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "title_en": "Nauryz - Kazakh New Year",
+      "title_ru": "Наурыз - Казахский Новый Год",
+      "title_kz": "Наурыз - Қазақ жаңа жылы",
+      "content_en": "Nauryz is the most important holiday in Kazakhstan, celebrated on March 21st, marking the spring equinox and the beginning of a new year according to the Persian calendar. The celebration includes various rituals, traditional games, and the preparation of special dishes like Nauryz kozhe. People visit relatives, exchange gifts, and participate in community festivities with music and dance.",
+      "content_ru": "Наурыз - самый важный праздник в Казахстане, отмечаемый 21 марта, знаменующий весеннее равноденствие и начало нового года по персидскому календарю. Празднование включает различные ритуалы, традиционные игры и приготовление особых блюд, таких как Наурыз көже. Люди навещают родственников, обмениваются подарками и участвуют в общественных празднествах с музыкой и танцами.",
+      "content_kz": "Наурыз - Қазақстандағы ең маңызды мереке, 21 наурызда тойланады, көктемгі теңелу мен парсы күнтізбесі бойынша жаңа жылдың басталуын белгілейді. Тойлау әртүрлі рәсімдерді, дәстүрлі ойындарды және Наурыз көже сияқты арнайы тағамдар дайындауды қамтиды. Адамдар туыстарына барады, сыйлықтар алмасады және музыка мен бимен қоғамдық мерекелерге қатысады.",
+      "slug": "nauryz-kazakh-new-year",
+      "main_image": null,
+      "images": [],
+      "video_url": null,
+      "season": "spring",
+      "popularity": 100,
+      "views_count": 1250
+    }
+  },
+  {
+    "model": "traditions.tradition",
+    "pk": 2,
+    "fields": {
+      "category": 2,
+      "title_en": "Betashar - Bride's Face Revealing Ceremony",
+      "title_ru": "Беташар - Обряд открытия лица невесты",
+      "title_kz": "Беташар - Қалыңдықтың бетін ашу рәсімі",
+      "content_en": "Betashar is a traditional Kazakh wedding ceremony where the bride's face is revealed to her new family. An akyn (traditional poet-singer) performs songs introducing the bride to her in-laws, describing their roles and the respect she should show them. This ritual symbolizes the bride's transition into her new family and is accompanied by traditional music and blessings.",
+      "content_ru": "Беташар - традиционная казахская свадебная церемония, где лицо невесты открывается её новой семье. Акын (традиционный поэт-певец) исполняет песни, представляя невесту её родственникам мужа, описывая их роли и уважение, которое она должна проявлять к ним. Этот ритуал символизирует переход невесты в новую семью и сопровождается традиционной музыкой и благословениями.",
+      "content_kz": "Беташар - қалыңдықтың бетін жаңа отбасына ашатын дәстүрлі қазақ үйлену рәсімі. Ақын қалыңдықты қайын жұртымен таныстыратын әндер орындайды, олардың рөлдері мен оларға көрсетуі керек құрметті сипаттайды. Бұл рәсім қалыңдықтың жаңа отбасына өтуін білдіреді және дәстүрлі музыка мен батамен жүреді.",
+      "slug": "betashar-bride-ceremony",
+      "main_image": null,
+      "images": [],
+      "video_url": null,
+      "season": "all",
+      "popularity": 85,
+      "views_count": 890
+    }
+  },
+  {
+    "model": "traditions.tradition",
+    "pk": 3,
+    "fields": {
+      "category": 3,
+      "title_en": "Beshbarmak - National Dish",
+      "title_ru": "Бешбармак - Национальное блюдо",
+      "title_kz": "Бесбармақ - Ұлттық тағам",
+      "content_en": "Beshbarmak, meaning 'five fingers' in Kazakh, is the national dish of Kazakhstan. It consists of boiled meat (usually horse or mutton) served over flat noodles with onions and broth. Traditionally eaten with hands, this dish is served at important celebrations and gatherings, symbolizing hospitality and abundance. The preparation and serving of beshbarmak follow specific traditions.",
+      "content_ru": "Бешбармак, что означает 'пять пальцев' на казахском языке, является национальным блюдом Казахстана. Оно состоит из вареного мяса (обычно конины или баранины), подаваемого на плоской лапше с луком и бульоном. Традиционно едят руками, это блюдо подается на важных торжествах и собраниях, символизируя гостеприимство и изобилие.",
+      "content_kz": "Бесбармақ, қазақ тілінде 'бес саусақ' дегенді білдіреді, Қазақстанның ұлттық тағамы болып табылады. Ол жалпақ кеспе үстінде пияз бен сорпамен бірге берілетін қайнатылған еттен (әдетте жылқы немесе қой еті) тұрады. Дәстүрлі түрде қолмен жеуге арналған бұл тағам маңызды мерекелер мен жиындарда беріледі, қонақжайлылық пен молшылықты білдіреді.",
+      "slug": "beshbarmak-national-dish",
+      "main_image": null,
+      "images": [],
+      "video_url": null,
+      "season": "all",
+      "popularity": 95,
+      "views_count": 2100
+    }
+  },
+  {
+    "model": "traditions.tradition",
+    "pk": 4,
+    "fields": {
+      "category": 4,
+      "title_en": "Kobyz - Traditional Musical Instrument",
+      "title_ru": "Кобыз - Традиционный музыкальный инструмент",
+      "title_kz": "Қобыз - Дәстүрлі музыкалық аспап",
+      "content_en": "The kobyz is an ancient Kazakh string instrument with a rich spiritual significance. Carved from a single piece of wood, it produces haunting sounds believed to have healing and mystical properties. Traditionally played by shamans and bards, the kobyz is central to Kazakh musical heritage and is experiencing a revival in contemporary music.",
+      "content_ru": "Кобыз - древний казахский струнный инструмент с богатым духовным значением. Вырезанный из цельного куска дерева, он издает завораживающие звуки, которым приписываются целебные и мистические свойства. Традиционно на нём играли шаманы и акыны, кобыз является центральным элементом казахского музыкального наследия и переживает возрождение в современной музыке.",
+      "content_kz": "Қобыз - бай рухани мәні бар ежелгі қазақ ішекті аспап. Бір ағаш бөліктен жасалған, ол емдік және мистикалық қасиеттері бар деп саналатын сиқырлы дыбыстар шығарады. Дәстүрлі түрде бақсылар мен жырауларға арналған қобыз қазақ музыкалық мұрасының орталығы болып табылады және қазіргі заманғы музыкада қайта жаңғырып келеді.",
+      "slug": "kobyz-traditional-instrument",
+      "main_image": null,
+      "images": [],
+      "video_url": null,
+      "season": "all",
+      "popularity": 70,
+      "views_count": 650
+    }
+  },
+  {
+    "model": "traditions.tradition",
+    "pk": 5,
+    "fields": {
+      "category": 5,
+      "title_en": "Syrmak - Traditional Felt Carpet",
+      "title_ru": "Сырмак - Традиционный войлочный ковёр",
+      "title_kz": "Сырмақ - Дәстүрлі киіз кілем",
+      "content_en": "Syrmak is a traditional Kazakh felt carpet made using ancient techniques. Created by sewing together pieces of colored felt in intricate geometric patterns, syrmak serves both practical and decorative purposes in yurts and homes. Each pattern carries symbolic meaning, representing elements of nature, protection, and prosperity. The art of syrmak-making is passed down through generations.",
+      "content_ru": "Сырмак - традиционный казахский войлочный ковёр, изготовленный по древним технологиям. Созданный путём сшивания кусков цветного войлока в замысловатые геометрические узоры, сырмак служит как практическим, так и декоративным целям в юртах и домах. Каждый узор несёт символическое значение, представляя элементы природы, защиту и процветание.",
+      "content_kz": "Сырмақ - ежелгі технология бойынша жасалған дәстүрлі қазақ киіз кілемі. Түрлі-түсті киізді күрделі геометриялық өрнектерге тігу арқылы жасалған сырмақ киіз үйлер мен үйлерде практикалық және сәндік мақсаттарға қызмет етеді. Әр өрнек табиғат элементтерін, қорғанысты және өркендеуді білдіретін символдық мағынаға ие.",
+      "slug": "syrmak-felt-carpet",
+      "main_image": null,
+      "images": [],
+      "video_url": null,
+      "season": "all",
+      "popularity": 60,
+      "views_count": 520
+    }
+  },
+  {
+    "model": "traditions.tradition",
+    "pk": 6,
+    "fields": {
+      "category": 1,
+      "title_en": "Kokpar - Horseback Wrestling",
+      "title_ru": "Көкпар - Конное состязание",
+      "title_kz": "Көкпар - Ат үстіндегі жарыс",
+      "content_en": "Kokpar is a traditional Central Asian sport played on horseback, where riders compete to grab a goat carcass and place it in the opposing team's goal. This ancient game demonstrates horsemanship, strength, and tactical skills. Kokpar is played during major celebrations and festivals, preserving nomadic warrior traditions.",
+      "content_ru": "Көкпар - традиционный центральноазиатский вид спорта, в котором всадники соревнуются, чтобы схватить тушу козла и поместить её в ворота противоположной команды. Эта древняя игра демонстрирует верховую езду, силу и тактические навыки. Көкпар проводится во время крупных празднований и фестивалей.",
+      "content_kz": "Көкпар - ат үстінде ойналатын дәстүрлі орталық азиялық спорт түрі, онда шабандоздар ешкі сойылын қармап, қарсы команданың қақпасына салу үшін жарысады. Бұл ежелгі ойын атқа мінерлікті, күшті және тактикалық дағдыларды көрсетеді. Көкпар ірі мерекелер мен фестивальдар кезінде өткізіледі.",
+      "slug": "kokpar-horseback-wrestling",
+      "main_image": null,
+      "images": [],
+      "video_url": null,
+      "season": "summer",
+      "popularity": 80,
+      "views_count": 920
+    }
+  }
+]
